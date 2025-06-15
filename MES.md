@@ -6,7 +6,8 @@ graph TD;
     B-->D;
     C-->D;
 
- actor A as Alice
+sequenceDiagram
+    actor A as Alice
     box White Group 
     participant B as Ben
     participant J as John
