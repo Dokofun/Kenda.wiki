@@ -5,13 +5,4 @@ graph TD;
     A-->C;
     B-->D;
     C-->D;
-
-sequenceDiagram
-    actor A as Alice
-    box White Group 
-    participant B as Ben
-    participant J as John
-    end
-    A->>J: Hello John, how are you?
-    J->>A: Great!
 ```
